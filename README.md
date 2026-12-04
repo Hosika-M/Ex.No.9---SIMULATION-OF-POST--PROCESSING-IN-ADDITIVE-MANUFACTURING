@@ -36,7 +36,8 @@
 
 <img width="1911" height="817" alt="Screenshot 2026-12-01 141552" src="https://github.com/user-attachments/assets/5575f63f-b545-438c-8e4b-559d03ca2916" />
 
-![Uploading Screenshot 2026-12-01 141615.png…]()
+<img width="1907" height="807" alt="Screenshot 2026-12-01 141615" src="https://github.com/user-attachments/assets/0c78efe4-9317-43a5-820a-25173426a959" />
+
 
 
 <img width="1907" height="807" alt="Screenshot 2026-12-01 141615" src="https://github.com/user-attachments/assets/8eb5db5e-e8de-4bf5-af00-42ad598498d5" />
